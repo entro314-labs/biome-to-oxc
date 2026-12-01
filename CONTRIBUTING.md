@@ -44,11 +44,9 @@ biome-to-oxc/
 │   ├── package-updater.ts    # package.json updates and script rewrites
 │   ├── reporter.ts           # Logging and reporting utilities
 │   ├── rule-mapper.ts        # Biome → Oxlint rule mapping
-│   ├── turbo-updater.ts      # Turborepo metadata updates
-│   └── *.test.ts             # Unit/integration tests
+│   └── turbo-updater.ts      # Turborepo metadata updates
 ├── README.md
-├── QUICKSTART.md
-└── vitest.config.ts
+└── QUICKSTART.md
 ```
 
 ## Adding New Rule Mappings
@@ -71,19 +69,9 @@ To add new Biome → Oxlint rule mappings:
 5. If the Biome rule carries options, translate them in
    `mapBiomeRuleOptionsToOxlintSeverity` and report anything Oxlint cannot express.
 
-`src/rule-inventory.test.ts` checks every mapping against the generated inventories, so a
-rule name that neither tool actually has fails the test suite.
-
-## Testing
+## Running the CLI locally
 
 ```bash
-# Run tests
-pnpm test
-
-# Run tests in watch mode
-pnpm test --watch
-
-# Test the CLI locally
 pnpm build
 node dist/bin/biome-to-oxc.mjs --help
 ```

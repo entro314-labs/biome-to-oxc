@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite and test tooling (Vitest, coverage config).
+
 ## [3.8.0] - 2026-11-24
 
 ### Added

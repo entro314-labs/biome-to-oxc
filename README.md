@@ -451,7 +451,7 @@ npx oxlint --type-aware --type-check
   presets are reported for manual review
 - Oxfmt is in beta; review formatting changes before replacing the existing formatter
 - Overlapping `overrides` are migrated as-is. Biome and Oxfmt both merge matching overrides field
-  by field with later entries winning, so the two agree; a conformance test pins this
+  by field with later entries winning, so the two agree
 - Type-aware linting is stable as of `oxlint-tsgolint` v7 and requires TypeScript 7; 60 of the 62
   targeted typescript-eslint rules are currently implemented (`naming-convention` and
   `prefer-destructuring` are not), and Oxlint 1.86 and later can enable all 60
@@ -558,9 +558,6 @@ pnpm install
 
 # Build the project
 pnpm build
-
-# Run tests
-pnpm test
 
 # Lint
 pnpm lint
